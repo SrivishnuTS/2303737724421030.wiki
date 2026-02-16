@@ -9,17 +9,17 @@ Welcome to the documentation for Machine Learning Assignment 1. This repository 
 
 
 
-👉  Concept Learning — Student Performance Classification
+👉  Concept Learning — Spam Email Classifier
 
 ![a965656b-addf-4553-949a-a9c2ec9e1af6](https://github.com/user-attachments/assets/e533d3ca-4693-4c4c-b04d-5a3d1707515f)
 
 
-👉  Decision Tree (Continuous) — Placement Prediction
+👉 Loan Default Prediction
 
 ![60ff3692-0516-45c5-b38c-f0f18d4d3df6](https://github.com/user-attachments/assets/0c353a4c-5741-4d92-ab37-b512b4ab61af)
 
 
-👉  ID3 Algorithm — Medical Diagnosis
+👉  Buy Computer Prediction (ID3 Algorithm)
 ![bea2566a-5ef3-44d4-899c-3052ddce70d2](https://github.com/user-attachments/assets/2f406331-e898-4e3f-a54f-01662d243f3f)
 
 
